@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 12% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 12% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 12% 16%;
+
+    /* Real estate professional blue */
+    --primary: 201 100% 23%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Vibrant orange accent */
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 210 12% 16%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Orange accent for CTAs */
+    --accent: 14 100% 61%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 201 100% 23%;
+
+    --radius: 0.375rem;
+
+    /* Success green for badges */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Featured property badge */
+    --featured: 142 71% 45%;
+    --featured-foreground: 0 0% 100%;
+
+    /* For rent badge */
+    --rent: 14 100% 61%;
+    --rent-foreground: 0 0% 100%;
+
+    /* For sale badge */
+    --sale: 201 100% 23%;
+    --sale-foreground: 0 0% 100%;
+
+    /* Overlay for hero */
+    --overlay: 0 0% 0%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 201 100% 23%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 14 100% 61%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 18%;
+    --input: 217 33% 18%;
+    --ring: 201 100% 23%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --featured: 142 71% 45%;
+    --featured-foreground: 0 0% 100%;
+
+    --rent: 14 100% 61%;
+    --rent-foreground: 0 0% 100%;
+
+    --sale: 201 100% 23%;
+    --sale-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
